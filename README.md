@@ -1,6 +1,6 @@
 # Ömer Faruk Kahraman
 
-**Junior Data & AI Engineer · Python · SQL · LLM Applications · Open to junior roles**
+**Junior Data & AI Engineer · Python · SQL · Open to junior roles**
 
 Computer Engineering graduate (2026), based in Şanlıurfa, Türkiye, open to relocation and remote. I'm focused on data and AI engineering: building systems in Python and SQL that collect data, process it and turn it into results. I use AI coding tools (Claude Code) every day, and I review and test the code they produce.
 
