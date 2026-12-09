@@ -39,7 +39,7 @@ Collected and cleaned images, applied augmentation and trained a CNN classifier.
 
 **Python · Pandas · TensorFlow/Keras · Flask · Anthropic API**
 
-### 🌙 [Nûr AI](https://github.com/omrfarukkahraman/nur-ai): LLM-powered mobile assistant
+### 🌙 Nûr AI: LLM-powered mobile assistant (private repo)
 A chat assistant built on the Gemini API, with location-based calculations and a subscription system.
 
 **Google Gemini API · RevenueCat · Flutter (AI-assisted)**
