@@ -1,50 +1,61 @@
 # Ömer Faruk Kahraman
 
-**Computer Engineer · Flutter, React & Applied AI · Open to junior roles**
+**Junior Data & AI Engineer · Python · SQL · LLM Applications · Open to junior roles**
 
-I’m a Computer Engineering graduate based in **Şanlıurfa, Türkiye**. I build software products end to end — from interfaces and APIs to mobile apps, simulations and AI-powered features.
+Computer Engineering graduate (2026), based in Şanlıurfa, Türkiye, open to relocation and remote. I'm focused on data and AI engineering: building systems in Python and SQL that collect data, process it and turn it into results. I use AI coding tools (Claude Code) every day, and I review and test the code they produce.
 
-My focus is simple: **turning real problems into working software.**
+**Now:** learning to build data pipelines with Docker, PostgreSQL, dbt and BigQuery (DataTalks.Club Data Engineering Zoomcamp, from Jan 2027), and documenting the journey in public.
 
-## Core Stack
+## Skills
 
-`React` · `TypeScript` · `Python` · `Flask` · `REST APIs` · `SQL`  
-`Flutter` · `Dart` · `Firebase` · `Riverpod` · `FCM`  
-`TensorFlow/Keras` · `Scikit-learn` · `Gemini API` · `Anthropic API`  
-`Git` · `GitHub` · `Postman` · `Google Colab`
+`Python` · `SQL` · `Pandas` · `scikit-learn`  
+`LLM APIs (Google Gemini, Anthropic)` · `Prompt design` · `Claude Code`  
+`Git` · `GitHub`
 
-## Selected Engineering Work
+**Learning now:** `Docker` · `PostgreSQL` · `dbt` · `BigQuery`
 
-### 🌙 [Nûr AI](https://github.com/omrfarukkahraman/nur-ai)
-A Flutter mobile product combining Gemini-powered assistance, location-based prayer times, qibla direction, notifications and premium subscription flows.
+## Certifications
 
-**Flutter · Dart · Gemini API · Riverpod · RevenueCat**
+- Python · Kaggle Learn (Dec 2026)
+- Claude Code 101 · Anthropic (Dec 2026)
+- Introduction to Generative AI · Google (Dec 2026)
+- SQL (Intermediate) · HackerRank (Sep 2026)
+- In progress: Kaggle Learn Pandas, Intro to SQL, Advanced SQL
 
-### 📳 [Titri](https://github.com/omrfarukkahraman/titri)
-A haptic-first communication MVP built around custom vibration patterns, real-time messaging and accessibility-oriented interaction design.
+## Projects
 
-**Flutter · Firebase · FCM · Riverpod · GoRouter**
+### 🧪 [yapay-zeka-yolculugu](https://github.com/omrfarukkahraman/yapay-zeka-yolculugu): AI learning log
+One small, runnable experiment for each lesson I study. Rules vs. a model trained on labelled examples: 15% vs. 55% correct on 151 sentences. A single neuron that learns the °C → °F formula from 20 examples.
 
+**Python · NumPy · scikit-learn**
 
-### 📍 [Seydişehir 42](https://github.com/omrfarukkahraman/seydisehir-42)
-A local business and coupon platform with authentication, role-based user flows, merchant features and community content.
+### 🎬 Automated video production pipeline
+A multi-stage pipeline: script JSON → scene timing → aligning voice recordings to the text with speech recognition → automated layout and quality checks → rendering. It produces the videos for several content channels I run; one video reached 624K views.
 
-**Flutter · Firebase Auth · Firestore · Riverpod**
+**Python · Whisper · TypeScript · Remotion · AI-assisted**
+
+### 🪨 Natural stone image classification
+Collected and cleaned images, applied augmentation and trained a CNN classifier. Predictions are served through a Flask API, and an LLM explains each result to the user.
+
+**Python · Pandas · TensorFlow/Keras · Flask · Anthropic API**
+
+### 🌙 [Nûr AI](https://github.com/omrfarukkahraman/nur-ai): LLM-powered mobile assistant
+A chat assistant built on the Gemini API, with location-based calculations and a subscription system.
+
+**Google Gemini API · RevenueCat · Flutter (AI-assisted)**
+
+### 📳 [Titri](https://github.com/omrfarukkahraman/titri) & 📍 [Seydişehir 42](https://github.com/omrfarukkahraman/seydisehir-42): real-time apps
+Titri: haptic messaging for visually and hearing impaired users, with message delivery between devices under 182 ms. Seydişehir 42: a role-based local business platform with real-time coupon tracking.
+
+**Firebase (Firestore, FCM, Auth) · AI-assisted**
 
 ## Experience
 
-**Boğaziçi University — Software & IT Intern**  
-React interfaces, reusable components, protected routes, form validation, REST API integration, search/filtering/pagination and responsive UI.
+**Boğaziçi University, IT Department · Software & IT Intern** (Jun – Jul 2026)  
+Worked on the university's live reservation system: forms, validation, and create/update/cancel flows over a REST API.
 
-**FLO Footwear Factory — Software Intern, R&D**  
-Built a Microsoft Power Apps solution to digitize production-time entry workflows previously handled on paper.
-
-**Hamza Usta — Technology & Digital Product**  
-Working on technology and digital product workflows for a family steel-design brand, including a Three.js-based 3D product configurator.
-
-## What I'm Looking For
-
-I’m open to opportunities where I can contribute as a **Junior Software Engineer, Full Stack Developer or AI Application Developer**, learn from a strong engineering team and ship real products.
+**FLO (footwear manufacturer) · R&D Intern** (Aug – Sep 2024)  
+Built a Microsoft Power Apps tool that moved paper-based production records to tablets.
 
 ## Contact
 
