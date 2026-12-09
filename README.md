@@ -49,6 +49,11 @@ Titri: haptic messaging for visually and hearing impaired users, with message de
 
 **Firebase (Firestore, FCM, Auth) · AI-assisted**
 
+### 🌲 [EcoGuard](https://github.com/omrfarukkahraman/ecoguard-dagitik-akustik-algilama-ile-ormanlari-koruma) & 🤖 [Autonomous Cave Robot](https://github.com/omrfarukkahraman/otonom-magara-kesif-ve-haritalama-robotu): simulations
+University course projects. EcoGuard: an acoustic sensor network that routes alerts to a gateway over multi-hop paths, with battery-aware nodes and route recovery. Cave robot: builds a grid map from 36 simulated distance sensors, explores unvisited areas and recovers when stuck.
+
+**Python · Pygame · graph routing (BFS) · cellular automata**
+
 ## Experience
 
 **Boğaziçi University, IT Department · Software & IT Intern** (Jun – Jul 2026)  
